@@ -1,5 +1,7 @@
 # CTF-writeups
 
+<img src="assets/logo.png" alt="CTF-writeups icon" width="96">
+
 My CTF writeups.
 
 In Swedish
