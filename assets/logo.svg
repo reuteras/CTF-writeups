@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>CTF-writeups</title>
+  <rect width="512" height="512" fill="#1d4d3a"/>
+  <path d="M128 72 H300 L400 172 V440 H128 Z" fill="#ffffff"/>
+  <path d="M300 72 V172 H400 Z" fill="#8fd8b4"/>
+  <path d="M188 184 V324" fill="none" stroke="#1d4d3a" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M196 188 H328 L298 226 L328 264 H196 Z" fill="#e4572e"/>
+  <path d="M188 376 H336" fill="none" stroke="#1d4d3a" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
